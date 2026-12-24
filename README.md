@@ -21,7 +21,7 @@
 ## Stack
 
 - **Markup & styles:** plain HTML and CSS, nothing to build
-- **Game:** *Paper plane*, a tiny one-button flyer. Hold to climb, let go to glide, and steer around birds and red balloons. Drawn on a `<canvas>` in vanilla JavaScript.
+- **Game:** *1,000 monkeys*, a one-button trading game. Hold to own the stock, let go to sell. After 25 seconds, 1,000 monkeys make your trades (as many, each held as long) at random times on the same chart. That's a permutation test, so the p-value says whether you were good or just lucky. Vanilla JavaScript on a `<canvas>`.
 - **Type:** [Schibsted Grotesk](https://fonts.google.com/specimen/Schibsted+Grotesk), one typeface for everything
 - **Palette:** one warm paper tone, near-black ink, and UW red for hover states
 - **Hosting:** GitHub Pages
@@ -31,7 +31,10 @@
 
 ```
 .
-├── index.html      # the whole homepage: markup, styles and the game
+├── index.html      # the homepage: markup and styles
+├── game.js         # the game: input, drawing and sound
+├── market.js       # the made-up market and the monkey statistics
+├── test.mjs        # checks that luck looks like luck and skill pays: node test.mjs
 ├── 404.html        # served by GitHub Pages for unknown paths
 ├── favicon.svg
 ├── assets/         # project pictures, social preview image and README screenshot
@@ -42,7 +45,7 @@
 
 ## Running locally
 
-There's no build step. Clone it and open the file, or serve the folder so the root-relative paths resolve:
+There's no build step. Clone it and serve the folder:
 
 ```sh
 git clone https://github.com/prayush27/prayushdesai.com.git
