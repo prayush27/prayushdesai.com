@@ -18,10 +18,6 @@
   <img alt="Screenshot of prayushdesai.com" src="assets/preview.png">
 </a>
 
-## Status
-
-The full version — projects, write-ups and a résumé — is in progress. For now the homepage is a single landing page with my links.
-
 ## Stack
 
 - **Markup & styles:** plain HTML and CSS, nothing to build
@@ -38,7 +34,7 @@ The full version — projects, write-ups and a résumé — is in progress. For 
 ├── index.html      # the whole homepage: markup, styles and the game
 ├── 404.html        # served by GitHub Pages for unknown paths
 ├── favicon.svg
-├── assets/         # social preview image and README screenshot
+├── assets/         # project pictures, social preview image and README screenshot
 ├── robots.txt
 ├── sitemap.xml
 └── CNAME           # points GitHub Pages at prayushdesai.com

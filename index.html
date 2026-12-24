@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prayush Desai</title>
-<meta name="description" content="Prayush Desai studies computer science at UW-Madison and is building Margin, a free Chrome extension that builds your course glossary while you study.">
+<meta name="description" content="Prayush Desai studies computer science at UW-Madison and makes small tools: Twinjet, Margin, Halo, clawdbar and MadPlan.">
 <meta name="theme-color" content="#f4f1ea">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://prayushdesai.com/">
@@ -18,7 +18,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" href="/assets/margin-card.webp" as="image" type="image/webp">
 <style>
   /* palette in OKLCH so equal lightness reads as equal */
   :root {
@@ -94,8 +93,9 @@
   .card-text .d { grid-column: 1 / -1; color: var(--soft); }
   .card .ext svg { stroke: var(--soft); }
   .card:hover .ext svg { transform: translate(1.5px, -1.5px); stroke: var(--ink); }
-  /* MadPlan: same card, no picture, so Margin leads */
-  .card.side { margin-top: 10px; }
+  .shot.jet img { aspect-ratio: 16 / 9; background: #2b2440; }
+  .card + .card { margin-top: 10px; }
+  /* same card, no picture, so the first two lead */
   .card.side .card-text { padding: 8px 10px 6px; }
 
   h2 .score { float: right; font-size: 13px; }
@@ -131,7 +131,7 @@
   .rise { opacity: 0; transform: translateY(4px); animation: in .6s var(--ease) forwards; }
   .rise:nth-child(2) { animation-delay: .05s; } .rise:nth-child(3) { animation-delay: .1s; }
   .rise:nth-child(4) { animation-delay: .15s; } .rise:nth-child(5) { animation-delay: .2s; }
-  .rise:nth-child(6) { animation-delay: .25s; }
+  .rise:nth-child(6) { animation-delay: .25s; } .rise:nth-child(7) { animation-delay: .3s; }
   @keyframes in { to { opacity: 1; transform: none; } }
 
   @media (prefers-reduced-motion: reduce) {
@@ -158,12 +158,36 @@
 
   <section class="rise">
     <h2>Now</h2>
+    <a class="card" href="https://github.com/prayush27/twinjet" target="_blank" rel="noopener">
+      <div class="shot jet"><img src="/assets/twinjet.svg" width="1600" height="900" alt="A twin-engine jet at sunset. The Claude Code engine stops at its limit, the Codex engine carries it through the night, and at sunrise the first engine starts again"></div>
+      <div class="card-text">
+        <span class="t ext">Twinjet<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg></span>
+        <span class="tag">Just launched</span>
+        <span class="d">When Claude Code hits its usage limit, Codex takes over in the same terminal tab. When the limit resets, you’re back in the same Claude chat.</span>
+      </div>
+    </a>
+  </section>
+
+  <section class="rise">
+    <h2>Also</h2>
     <a class="card" href="https://margin.prayushdesai.com" target="_blank" rel="noopener">
-      <div class="shot"><img src="/assets/margin-card.webp" width="1180" height="490" alt="Lecture notes with heap and priority queue underlined, and their definitions written in the page margin"></div>
+      <div class="shot"><img src="/assets/margin-card.webp" width="1180" height="490" loading="lazy" alt="Lecture notes with heap and priority queue underlined, and their definitions written in the page margin"></div>
       <div class="card-text">
         <span class="t ext">Margin<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg></span>
-        <span class="tag">In progress</span>
+        <span class="tag">On the Chrome Web Store</span>
         <span class="d">A free Chrome extension that builds your course glossary while you study. Save a term once and its definition shows up on your course pages and lecture PDFs.</span>
+      </div>
+    </a>
+    <a class="card side" href="https://github.com/prayush27/halo" target="_blank" rel="noopener">
+      <div class="card-text">
+        <span class="t ext">Halo<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg></span>
+        <span class="d">A teleprompter that sits under your MacBook’s camera and follows your voice, so reading looks like eye contact.</span>
+      </div>
+    </a>
+    <a class="card side" href="https://github.com/prayush27/clawdbar" target="_blank" rel="noopener">
+      <div class="card-text">
+        <span class="t ext">clawdbar<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg></span>
+        <span class="d">Claude Code, live on your Touch Bar. A pixel Claude shows what it’s doing and lets you approve commands with Touch ID.</span>
       </div>
     </a>
     <a class="card side" href="https://github.com/prayush27/madplan" target="_blank" rel="noopener">
